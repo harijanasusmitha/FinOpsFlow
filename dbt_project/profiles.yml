@@ -1,0 +1,8 @@
+finopsflow:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "C:/Users/susmi/OneDrive/Desktop/FinOpsFlow/data/finopsflow.duckdb"
+      schema: main
+      threads: 1

@@ -1,0 +1,13 @@
+name: finopsflow
+version: "1.0.0"
+config-version: 2
+
+profile: finopsflow
+
+model-paths:
+  - models
+
+models:
+  finopsflow:
+    staging:
+      +materialized: view

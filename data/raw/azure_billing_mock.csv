@@ -1,0 +1,6 @@
+date,meterCategory,resourceName,pretaxCost,currency,resourceLocation
+2026-12-01,Virtual Machines,VM-Server-01,150.5,USD,Central India
+2026-12-02,Storage,Storage-Account-01,40.0,USD,Central India
+2026-12-03,SQL Database,SQL-Database-01,90.75,USD,East US
+2026-12-04,Azure Functions,Function-App-01,15.25,USD,Central India
+2026-12-05,Virtual Machines,VM-Server-02,110.0,USD,East US

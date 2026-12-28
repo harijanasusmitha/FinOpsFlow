@@ -1,0 +1,6 @@
+lineItem/ProductCode,lineItem/UnblendedCost,lineItem/UsageType,product/region
+AmazonEC2,120.5,EC2-Compute,ap-south-1
+AmazonS3,45.0,S3-Storage,ap-south-1
+AmazonRDS,85.75,RDS-Database,ap-south-1
+AWSLambda,12.25,Lambda-Requests,ap-south-1
+AmazonEC2,95.0,EC2-Compute,us-east-1

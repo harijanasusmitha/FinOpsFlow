@@ -1,0 +1,41 @@
+
+FINOPSFLOW - WEEK 1 PROJECT REPORT
+
+Project: Cloud Cost Intelligence & Unit Economics Engine
+
+WEEK 1 ACTIVITIES:
+
+Day 1: Project Setup
+Day 2: AWS Billing Data Collection
+Day 3: Azure Billing Data Collection
+Day 4: Data Inspection and Validation
+Day 5: CSV to Parquet Conversion
+Day 6: DuckDB Database Setup
+Day 7: Testing and Documentation
+
+TOOLS USED:
+Python
+Pandas
+PyArrow
+DuckDB
+SQL
+VS Code
+
+DATASETS:
+AWS Mock Billing Records: 5
+Azure Mock Billing Records: 5
+
+DATABASE TABLES:
+aws_billing
+azure_billing
+
+CLOUD COST SUMMARY:
+AWS Total Cost: $358.50
+Azure Total Cost: $406.50
+
+DATA SOURCE:
+Synthetic mock training data.
+Not actual customer cloud invoices.
+
+RESULT:
+Week 1 testing completed successfully.

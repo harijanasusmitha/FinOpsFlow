@@ -1,0 +1,337 @@
+[0m21:47:59.987590 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFF4C4E3C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFF1B60910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFF729B9D0>]}
+
+
+============================== 21:47:59.998979 | bb6cee28-8b7c-46b8-8a64-4e88f8dff4c4 ==============================
+[0m21:47:59.998979 [info ] [MainThread]: Running with dbt=1.12.8
+[0m21:48:00.001190 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\susmi\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'log_path': 'logs'}
+[0m21:48:00.081073 [info ] [MainThread]: dbt version: 1.12.8
+[0m21:48:00.082987 [info ] [MainThread]: python version: 3.13.13
+[0m21:48:00.084658 [info ] [MainThread]: python path: C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\.venv\Scripts\python.exe
+[0m21:48:00.086202 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m21:48:00.088181 [info ] [MainThread]: Using profiles dir at C:\Users\susmi\.dbt
+[0m21:48:00.090487 [info ] [MainThread]: Using profiles.yml file at C:\Users\susmi\.dbt\profiles.yml
+[0m21:48:00.093066 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\dbt_project\dbt_project.yml
+[0m21:48:00.097936 [info ] [MainThread]: Configuration:
+[0m21:48:00.100126 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m21:48:00.102201 [info ] [MainThread]:   dbt_project.yml file [[31mERROR invalid[0m]
+[0m21:48:00.104944 [info ] [MainThread]: Required dependencies:
+[0m21:48:00.107229 [debug] [MainThread]: Executing "git --help"
+[0m21:48:00.276661 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:48:00.277867 [debug] [MainThread]: STDERR: "b''"
+[0m21:48:00.278917 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:48:00.280261 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m21:48:00.281799 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m21:48:00.283116 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\susmi\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m21:48:00.284319 [info ] [MainThread]: Project loading failed for the following reason:
+Runtime Error
+  dbt_project.yml does not parse to a dictionary
+
+
+[0m21:48:00.286906 [debug] [MainThread]: Command `dbt debug` failed at 21:48:00.286284 after 0.81 seconds
+[0m21:48:00.287988 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFF737C770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFF72F4DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFF72F9040>]}
+[0m21:48:00.289603 [debug] [MainThread]: Flushing usage events
+[0m21:48:03.405100 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:51:34.392282 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C684BBE3C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C681B30910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C68720F9D0>]}
+
+
+============================== 21:51:34.402191 | d646a7ab-89ec-47ff-a000-258108563c08 ==============================
+[0m21:51:34.402191 [info ] [MainThread]: Running with dbt=1.12.8
+[0m21:51:34.404129 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\susmi\\OneDrive\\Desktop\\FinOpsFlow\\dbt_project', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m21:51:34.454376 [info ] [MainThread]: dbt version: 1.12.8
+[0m21:51:34.455608 [info ] [MainThread]: python version: 3.13.13
+[0m21:51:34.456505 [info ] [MainThread]: python path: C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\.venv\Scripts\python.exe
+[0m21:51:34.457323 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m21:51:34.730436 [info ] [MainThread]: Using profiles dir at C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\dbt_project
+[0m21:51:34.730964 [info ] [MainThread]: Using profiles.yml file at C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\dbt_project\profiles.yml
+[0m21:51:34.731367 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\dbt_project\dbt_project.yml
+[0m21:51:34.733271 [info ] [MainThread]: adapter type: duckdb
+[0m21:51:34.733902 [info ] [MainThread]: adapter version: 1.12.0
+[0m21:51:34.735057 [info ] [MainThread]: Configuration:
+[0m21:51:34.735606 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:51:34.736148 [info ] [MainThread]:   dbt_project.yml file [[31mERROR invalid[0m]
+[0m21:51:34.736523 [info ] [MainThread]: Required dependencies:
+[0m21:51:34.736925 [debug] [MainThread]: Executing "git --help"
+[0m21:51:34.925493 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:51:34.925920 [debug] [MainThread]: STDERR: "b''"
+[0m21:51:34.926187 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:51:34.926706 [info ] [MainThread]: Connection:
+[0m21:51:34.927069 [info ] [MainThread]:   database: finopsflow
+[0m21:51:34.927380 [info ] [MainThread]:   schema: main
+[0m21:51:34.927870 [info ] [MainThread]:   path: C:/Users/susmi/OneDrive/Desktop/FinOpsFlow/data/finopsflow.duckdb
+[0m21:51:34.928365 [info ] [MainThread]:   config_options: None
+[0m21:51:34.928782 [info ] [MainThread]:   extensions: None
+[0m21:51:34.929514 [info ] [MainThread]:   extension_repositories: None
+[0m21:51:34.930507 [info ] [MainThread]:   settings: {}
+[0m21:51:34.931957 [info ] [MainThread]:   external_root: .
+[0m21:51:34.936453 [info ] [MainThread]:   use_credential_provider: None
+[0m21:51:34.938477 [info ] [MainThread]:   attach: None
+[0m21:51:34.943330 [info ] [MainThread]:   filesystems: None
+[0m21:51:34.945307 [info ] [MainThread]:   plugins: None
+[0m21:51:34.947011 [info ] [MainThread]:   disable_transactions: False
+[0m21:51:34.948817 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m21:51:35.628924 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m21:51:35.890735 [debug] [MainThread]: Using duckdb connection "debug"
+[0m21:51:35.891029 [debug] [MainThread]: On debug: select 1 as id
+[0m21:51:35.891202 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:51:35.974203 [debug] [MainThread]: SQL status: OK in 0.083 seconds
+[0m21:51:35.976992 [debug] [MainThread]: On debug: Close
+[0m21:51:35.978256 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:51:35.979372 [info ] [MainThread]: [31m1 check failed:[0m
+[0m21:51:35.980578 [info ] [MainThread]: Project loading failed for the following reason:
+Runtime Error
+  dbt_project.yml does not parse to a dictionary
+
+
+[0m21:51:35.983138 [debug] [MainThread]: Command `dbt debug` failed at 21:51:35.982771 after 1.98 seconds
+[0m21:51:35.983793 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m21:51:35.989851 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C687AA2C40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C687A97530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C687A98050>]}
+[0m21:51:35.991205 [debug] [MainThread]: Flushing usage events
+[0m21:51:38.628847 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:54:24.775292 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E64E01E3C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E64AE90910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E65066F9D0>]}
+
+
+============================== 21:54:24.785739 | 1dc6da35-6d58-49f4-8eea-fab2dfa891c3 ==============================
+[0m21:54:24.785739 [info ] [MainThread]: Running with dbt=1.12.8
+[0m21:54:24.787864 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\susmi\\OneDrive\\Desktop\\FinOpsFlow\\dbt_project', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\susmi\\OneDrive\\Desktop\\FinOpsFlow\\dbt_project\\logs'}
+[0m21:54:24.825552 [info ] [MainThread]: dbt version: 1.12.8
+[0m21:54:24.826371 [info ] [MainThread]: python version: 3.13.13
+[0m21:54:24.826940 [info ] [MainThread]: python path: C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\.venv\Scripts\python.exe
+[0m21:54:24.827465 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m21:54:25.027343 [info ] [MainThread]: Using profiles dir at C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\dbt_project
+[0m21:54:25.028530 [info ] [MainThread]: Using profiles.yml file at C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\dbt_project\profiles.yml
+[0m21:54:25.029873 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\dbt_project\dbt_project.yml
+[0m21:54:25.035123 [info ] [MainThread]: adapter type: duckdb
+[0m21:54:25.036212 [info ] [MainThread]: adapter version: 1.12.0
+[0m21:54:25.291208 [info ] [MainThread]: Configuration:
+[0m21:54:25.291720 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:54:25.292141 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:54:25.292524 [info ] [MainThread]: Required dependencies:
+[0m21:54:25.292886 [debug] [MainThread]: Executing "git --help"
+[0m21:54:25.366521 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:54:25.366944 [debug] [MainThread]: STDERR: "b''"
+[0m21:54:25.367378 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:54:25.367901 [info ] [MainThread]: Connection:
+[0m21:54:25.368192 [info ] [MainThread]:   database: finopsflow
+[0m21:54:25.368412 [info ] [MainThread]:   schema: main
+[0m21:54:25.368650 [info ] [MainThread]:   path: C:/Users/susmi/OneDrive/Desktop/FinOpsFlow/data/finopsflow.duckdb
+[0m21:54:25.368869 [info ] [MainThread]:   config_options: None
+[0m21:54:25.369103 [info ] [MainThread]:   extensions: None
+[0m21:54:25.369315 [info ] [MainThread]:   extension_repositories: None
+[0m21:54:25.369585 [info ] [MainThread]:   settings: {}
+[0m21:54:25.369819 [info ] [MainThread]:   external_root: .
+[0m21:54:25.370240 [info ] [MainThread]:   use_credential_provider: None
+[0m21:54:25.370536 [info ] [MainThread]:   attach: None
+[0m21:54:25.370880 [info ] [MainThread]:   filesystems: None
+[0m21:54:25.371255 [info ] [MainThread]:   plugins: None
+[0m21:54:25.371530 [info ] [MainThread]:   disable_transactions: False
+[0m21:54:25.371971 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m21:54:25.558992 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m21:54:25.607637 [debug] [MainThread]: Using duckdb connection "debug"
+[0m21:54:25.607911 [debug] [MainThread]: On debug: select 1 as id
+[0m21:54:25.608079 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:54:25.636149 [debug] [MainThread]: SQL status: OK in 0.028 seconds
+[0m21:54:25.636838 [debug] [MainThread]: On debug: Close
+[0m21:54:25.637075 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:54:25.637417 [info ] [MainThread]: [32mAll checks passed![0m
+[0m21:54:25.638023 [debug] [MainThread]: Command `dbt debug` succeeded at 21:54:25.637946 after 1.16 seconds
+[0m21:54:25.638210 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m21:54:25.639574 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E650EB5220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E650F27D10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E650EABDF0>]}
+[0m21:54:25.639877 [debug] [MainThread]: Flushing usage events
+[0m21:54:28.326617 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:55:13.494751 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020740E2E3C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002073DCA0910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207434D7B10>]}
+
+
+============================== 21:55:13.504416 | 6b266e04-e8c6-453a-8748-e755a49ccf4a ==============================
+[0m21:55:13.504416 [info ] [MainThread]: Running with dbt=1.12.8
+[0m21:55:13.506349 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\susmi\\OneDrive\\Desktop\\FinOpsFlow\\dbt_project', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\susmi\\OneDrive\\Desktop\\FinOpsFlow\\dbt_project\\logs'}
+[0m21:55:13.990562 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6b266e04-e8c6-453a-8748-e755a49ccf4a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020741337360>]}
+[0m21:55:14.076127 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6b266e04-e8c6-453a-8748-e755a49ccf4a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020743B26BE0>]}
+[0m21:55:14.079357 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m21:55:14.444465 [debug] [MainThread]: checksum: c81d99bf5baba7ff9286474cea3c7c3e37d9af162bd9548c1ca13f7fdabe2109, vars: {}, profile: finopsflow, target: dev, version: 1.12.8
+[0m21:55:14.446773 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m21:55:14.447928 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '6b266e04-e8c6-453a-8748-e755a49ccf4a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020743BC3350>]}
+[0m21:55:16.062969 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '6b266e04-e8c6-453a-8748-e755a49ccf4a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020743AFE8A0>]}
+[0m21:55:16.121592 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\dbt_project\target\manifest.json
+[0m21:55:16.124034 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\dbt_project\target\semantic_manifest.json
+[0m21:55:16.140782 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\dbt_project\target\osi_document.json
+[0m21:55:16.160104 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '6b266e04-e8c6-453a-8748-e755a49ccf4a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020744236DD0>]}
+[0m21:55:16.160836 [info ] [MainThread]: Found 1 model, 1 source, 530 macros
+[0m21:55:16.161576 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6b266e04-e8c6-453a-8748-e755a49ccf4a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207441B2410>]}
+[0m21:55:16.164821 [info ] [MainThread]: 
+[0m21:55:16.165757 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m21:55:16.166309 [info ] [MainThread]: 
+[0m21:55:16.167200 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m21:55:16.169065 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_finopsflow'
+[0m21:55:16.353060 [debug] [ThreadPool]: Using duckdb connection "list_finopsflow"
+[0m21:55:16.353514 [debug] [ThreadPool]: On list_finopsflow: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finopsflow", "target_name": "dev", "connection_name": "list_finopsflow"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"finopsflow"'
+    
+  
+  
+[0m21:55:16.353814 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:55:16.439094 [debug] [ThreadPool]: SQL status: OK in 0.085 seconds
+[0m21:55:16.441772 [debug] [ThreadPool]: On list_finopsflow: Close
+[0m21:55:16.443629 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_finopsflow, now create_finopsflow_main)
+[0m21:55:16.444758 [debug] [ThreadPool]: Creating schema "database: "finopsflow"
+schema: "main"
+"
+[0m21:55:16.460077 [debug] [ThreadPool]: Using duckdb connection "create_finopsflow_main"
+[0m21:55:16.460935 [debug] [ThreadPool]: On create_finopsflow_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finopsflow", "target_name": "dev", "connection_name": "create_finopsflow_main"} */
+select database_name, type from duckdb_databases()
+[0m21:55:16.461895 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m21:55:16.464858 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m21:55:16.468648 [debug] [ThreadPool]: Using duckdb connection "create_finopsflow_main"
+[0m21:55:16.469480 [debug] [ThreadPool]: On create_finopsflow_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finopsflow", "target_name": "dev", "connection_name": "create_finopsflow_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='finopsflow'
+        and type != 'duckdb'
+    
+  
+[0m21:55:16.472723 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m21:55:16.475724 [debug] [ThreadPool]: Using duckdb connection "create_finopsflow_main"
+[0m21:55:16.476515 [debug] [ThreadPool]: On create_finopsflow_main: BEGIN
+[0m21:55:16.478128 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m21:55:16.478997 [debug] [ThreadPool]: Using duckdb connection "create_finopsflow_main"
+[0m21:55:16.479704 [debug] [ThreadPool]: On create_finopsflow_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finopsflow", "target_name": "dev", "connection_name": "create_finopsflow_main"} */
+
+    
+    
+        create schema if not exists "finopsflow"."main"
+    
+[0m21:55:16.481649 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m21:55:16.483929 [debug] [ThreadPool]: On create_finopsflow_main: COMMIT
+[0m21:55:16.484819 [debug] [ThreadPool]: Using duckdb connection "create_finopsflow_main"
+[0m21:55:16.485746 [debug] [ThreadPool]: On create_finopsflow_main: COMMIT
+[0m21:55:16.487363 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m21:55:16.488253 [debug] [ThreadPool]: On create_finopsflow_main: Close
+[0m21:55:16.492332 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_finopsflow_main'
+[0m21:55:16.504331 [debug] [ThreadPool]: Using duckdb connection "list_finopsflow_main"
+[0m21:55:16.505584 [debug] [ThreadPool]: On list_finopsflow_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finopsflow", "target_name": "dev", "connection_name": "list_finopsflow_main"} */
+select
+      'finopsflow' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'finopsflow'
+  
+[0m21:55:16.506437 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:55:16.523246 [debug] [ThreadPool]: SQL status: OK in 0.017 seconds
+[0m21:55:16.527174 [debug] [ThreadPool]: On list_finopsflow_main: Close
+[0m21:55:16.531695 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6b266e04-e8c6-453a-8748-e755a49ccf4a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207447413D0>]}
+[0m21:55:16.532965 [debug] [MainThread]: Using duckdb connection "master"
+[0m21:55:16.533743 [debug] [MainThread]: On master: BEGIN
+[0m21:55:16.534388 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:55:16.536076 [debug] [MainThread]: SQL status: OK in 0.002 seconds
+[0m21:55:16.536888 [debug] [MainThread]: On master: COMMIT
+[0m21:55:16.537556 [debug] [MainThread]: Using duckdb connection "master"
+[0m21:55:16.538139 [debug] [MainThread]: On master: COMMIT
+[0m21:55:16.539517 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m21:55:16.540290 [debug] [MainThread]: On master: Close
+[0m21:55:16.562834 [debug] [Thread-1 (]: Began running node model.finopsflow.stg_cloud_billing
+[0m21:55:16.564438 [info ] [Thread-1 (]: 1 of 1 START sql view model main.stg_cloud_billing ............................. [RUN]
+[0m21:55:16.566321 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.finopsflow.stg_cloud_billing'
+[0m21:55:16.567300 [debug] [Thread-1 (]: Began compiling node model.finopsflow.stg_cloud_billing
+[0m21:55:16.585099 [debug] [Thread-1 (]: Writing injected SQL for node "model.finopsflow.stg_cloud_billing"
+[0m21:55:16.596498 [debug] [Thread-1 (]: Began executing node model.finopsflow.stg_cloud_billing
+[0m21:55:16.600072 [debug] [Thread-1 (]: Using duckdb connection "model.finopsflow.stg_cloud_billing"
+[0m21:55:16.601596 [debug] [Thread-1 (]: On model.finopsflow.stg_cloud_billing: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finopsflow", "target_name": "dev", "node_id": "model.finopsflow.stg_cloud_billing"} */
+
+            select database_name, schema_name, table_name, constraint_type, referenced_table
+            from duckdb_constraints()
+            where constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+            
+[0m21:55:16.602744 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m21:55:16.624602 [debug] [Thread-1 (]: SQL status: OK in 0.022 seconds
+[0m21:55:16.724196 [debug] [Thread-1 (]: Writing runtime sql for node "model.finopsflow.stg_cloud_billing"
+[0m21:55:16.758164 [debug] [Thread-1 (]: Using duckdb connection "model.finopsflow.stg_cloud_billing"
+[0m21:55:16.759130 [debug] [Thread-1 (]: On model.finopsflow.stg_cloud_billing: BEGIN
+[0m21:55:16.760679 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m21:55:16.761425 [debug] [Thread-1 (]: Using duckdb connection "model.finopsflow.stg_cloud_billing"
+[0m21:55:16.762123 [debug] [Thread-1 (]: On model.finopsflow.stg_cloud_billing: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finopsflow", "target_name": "dev", "node_id": "model.finopsflow.stg_cloud_billing"} */
+
+  
+  create view "finopsflow"."main"."stg_cloud_billing__dbt_tmp" as (
+    SELECT
+    ServiceProviderName,
+    ServiceName,
+    ServiceCategory,
+    CAST(BilledCost AS DOUBLE) AS BilledCost,
+    BillingCurrency,
+    CAST(ChargePeriodStart AS DATE) AS ChargePeriodStart,
+    CAST(ChargePeriodEnd AS DATE) AS ChargePeriodEnd,
+    RegionName,
+    ResourceName
+FROM "finopsflow"."main"."unified_focus"
+  );
+
+[0m21:55:16.763681 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m21:55:16.774926 [debug] [Thread-1 (]: Using duckdb connection "model.finopsflow.stg_cloud_billing"
+[0m21:55:16.776582 [debug] [Thread-1 (]: On model.finopsflow.stg_cloud_billing: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finopsflow", "target_name": "dev", "node_id": "model.finopsflow.stg_cloud_billing"} */
+alter view "finopsflow"."main"."stg_cloud_billing__dbt_tmp" rename to "stg_cloud_billing"
+[0m21:55:16.779588 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m21:55:16.814009 [debug] [Thread-1 (]: On model.finopsflow.stg_cloud_billing: COMMIT
+[0m21:55:16.815194 [debug] [Thread-1 (]: Using duckdb connection "model.finopsflow.stg_cloud_billing"
+[0m21:55:16.816731 [debug] [Thread-1 (]: On model.finopsflow.stg_cloud_billing: COMMIT
+[0m21:55:16.824923 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m21:55:16.844109 [debug] [Thread-1 (]: Using duckdb connection "model.finopsflow.stg_cloud_billing"
+[0m21:55:16.845710 [debug] [Thread-1 (]: On model.finopsflow.stg_cloud_billing: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finopsflow", "target_name": "dev", "node_id": "model.finopsflow.stg_cloud_billing"} */
+
+      drop view if exists "finopsflow"."main"."stg_cloud_billing__dbt_backup" cascade
+    
+[0m21:55:16.849553 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m21:55:16.856030 [debug] [Thread-1 (]: On model.finopsflow.stg_cloud_billing: Close
+[0m21:55:16.861414 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6b266e04-e8c6-453a-8748-e755a49ccf4a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207444FB540>]}
+[0m21:55:16.863378 [info ] [Thread-1 (]: 1 of 1 OK created sql view model main.stg_cloud_billing ........................ [[32mOK[0m in 0.29s]
+[0m21:55:16.865650 [debug] [Thread-1 (]: Finished running node model.finopsflow.stg_cloud_billing
+[0m21:55:16.869342 [debug] [MainThread]: Using duckdb connection "master"
+[0m21:55:16.870207 [debug] [MainThread]: On master: BEGIN
+[0m21:55:16.870817 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m21:55:16.872274 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m21:55:16.873057 [debug] [MainThread]: On master: COMMIT
+[0m21:55:16.873656 [debug] [MainThread]: Using duckdb connection "master"
+[0m21:55:16.874706 [debug] [MainThread]: On master: COMMIT
+[0m21:55:16.876935 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m21:55:16.877921 [debug] [MainThread]: On master: Close
+[0m21:55:16.879057 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:55:16.879795 [debug] [MainThread]: Connection 'create_finopsflow_main' was properly closed.
+[0m21:55:16.880643 [debug] [MainThread]: Connection 'list_finopsflow_main' was properly closed.
+[0m21:55:16.881208 [debug] [MainThread]: Connection 'model.finopsflow.stg_cloud_billing' was properly closed.
+[0m21:55:16.894250 [info ] [MainThread]: 
+[0m21:55:16.896105 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 0.73 seconds (0.73s).
+[0m21:55:16.898579 [debug] [MainThread]: Command end result
+[0m21:55:16.985864 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\dbt_project\target\manifest.json
+[0m21:55:16.993279 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\dbt_project\target\semantic_manifest.json
+[0m21:55:17.000626 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\dbt_project\target\osi_document.json
+[0m21:55:17.021037 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\susmi\OneDrive\Desktop\FinOpsFlow\dbt_project\target\run_results.json
+[0m21:55:17.022166 [info ] [MainThread]: 
+[0m21:55:17.023934 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m21:55:17.025365 [info ] [MainThread]: 
+[0m21:55:17.026638 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m21:55:17.029322 [debug] [MainThread]: Command `dbt run` succeeded at 21:55:17.028895 after 3.92 seconds
+[0m21:55:17.036732 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020744944F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020744867140>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020744343450>]}
+[0m21:55:17.038799 [debug] [MainThread]: Flushing usage events
+[0m21:55:19.015140 [debug] [MainThread]: An error was encountered while trying to flush usage events
