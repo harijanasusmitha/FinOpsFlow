@@ -1,13 +1,13 @@
-FinOpsFlow – Cloud Cost Intelligence and Unit Economics Engine
+**FinOpsFlow – Cloud Cost Intelligence and Unit Economics Engine**
 
 Individual Project
 
-Project Overview
+**Project Overview**
 
 FinOpsFlow is a cloud financial management and data analytics project designed to analyze, standardize, and monitor cloud spending across multiple cloud service providers.
 
-Technologies Used
-
+**Technologies Used
+**
 - Python
 - SQL
 - DuckDB
@@ -16,7 +16,7 @@ Technologies Used
 - AWS and Azure billing data
 - Git and GitHub
 
-Key Features
+**Key Features**
 
 - Cloud cost data ingestion
 - AWS and Azure cost analysis
@@ -25,7 +25,7 @@ Key Features
 - Data quality validation
 - Unified reporting
 
-Project Structure
+**Project Structure**
 
 - "data/" – Sample cloud billing data
 - "src/" – Python source code
@@ -33,10 +33,10 @@ Project Structure
 - "reports/" – Project reports
 - "documentation/" – Project documentation
 
-Developed By
+**Developed By**
 
 Harijana Susmitha
 
-Project Type
+**Project Type**
 
 Individual Project
